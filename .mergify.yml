@@ -5,7 +5,7 @@ pull_request_rules:
         - author=github-actions[bot]
         - author=scala-steward
         - author=majk-p
-      - status-success~=Build and Test
+      - check-success~=Build and Test
       - body~=labels:(.*semver-patch.*)|(.*semver-spec-patch.*)
     actions:
       merge:
